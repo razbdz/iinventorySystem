@@ -1,0 +1,14 @@
+/Users/Razije/RiderProjects/iinventorySystem/iinventorySystem/bin/Debug/net9.0/iinventorySystem
+/Users/Razije/RiderProjects/iinventorySystem/iinventorySystem/bin/Debug/net9.0/iinventorySystem.deps.json
+/Users/Razije/RiderProjects/iinventorySystem/iinventorySystem/bin/Debug/net9.0/iinventorySystem.runtimeconfig.json
+/Users/Razije/RiderProjects/iinventorySystem/iinventorySystem/bin/Debug/net9.0/iinventorySystem.dll
+/Users/Razije/RiderProjects/iinventorySystem/iinventorySystem/bin/Debug/net9.0/iinventorySystem.pdb
+/Users/Razije/RiderProjects/iinventorySystem/iinventorySystem/obj/Debug/net9.0/iinventorySystem.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Razije/RiderProjects/iinventorySystem/iinventorySystem/obj/Debug/net9.0/iinventorySystem.AssemblyInfoInputs.cache
+/Users/Razije/RiderProjects/iinventorySystem/iinventorySystem/obj/Debug/net9.0/iinventorySystem.AssemblyInfo.cs
+/Users/Razije/RiderProjects/iinventorySystem/iinventorySystem/obj/Debug/net9.0/iinventorySystem.csproj.CoreCompileInputs.cache
+/Users/Razije/RiderProjects/iinventorySystem/iinventorySystem/obj/Debug/net9.0/iinventorySystem.dll
+/Users/Razije/RiderProjects/iinventorySystem/iinventorySystem/obj/Debug/net9.0/refint/iinventorySystem.dll
+/Users/Razije/RiderProjects/iinventorySystem/iinventorySystem/obj/Debug/net9.0/iinventorySystem.pdb
+/Users/Razije/RiderProjects/iinventorySystem/iinventorySystem/obj/Debug/net9.0/iinventorySystem.genruntimeconfig.cache
+/Users/Razije/RiderProjects/iinventorySystem/iinventorySystem/obj/Debug/net9.0/ref/iinventorySystem.dll
